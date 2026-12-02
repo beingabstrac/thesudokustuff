@@ -1,7 +1,7 @@
 {
-  "next_offset": 343,
-  "difficulty": "medium",
+  "next_offset": 345,
+  "difficulty": "hard",
   "last_puzzle_id": 3,
-  "last_date": "2020-10-29",
-  "last_sudoku_id": 1030
+  "last_date": "2020-10-31",
+  "last_sudoku_id": 1037
 }
